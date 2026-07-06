@@ -1,0 +1,195 @@
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 30px 60px;
+    min-height: 100vh;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 100px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#unique {
+    background-color: #8a2be2;
+    color: white;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 50%;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+header h2 {
+    margin: 0;
+    color: black;
+    font-size: 24px;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+.active-btn, .contact-btn {
+    background-color: #8a2be2;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 4px;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+}
+
+h1 {
+    font-size: 60px;
+    margin: 0 0 20px 0;
+    color: #111;
+    line-height: 1.1;
+}
+
+.hero-left p {
+    color: #444;
+    font-size: 15px;
+    line-height: 1.6;
+    margin: 0 0 30px 0;
+}
+
+.highlight {
+    border-bottom: 2px solid #ffb3d9;
+}
+
+.hello-btn {
+    background-color: #8a2be2;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 4px;
+    width: max-content;
+    margin-bottom: 50px;
+}
+
+.stats {
+    display: flex;
+    gap: 4px;
+}
+
+.stat-box {
+    background-color: #f4e8ff;
+    padding: 25px 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+}
+
+.stat-box h2 {
+    margin: 0 0 5px 0;
+    color: #111;
+    font-size: 24px;
+}
+
+.stat-box p {
+    margin: 0;
+    font-size: 12px;
+    color: #666;
+}
+
+.pet-section {
+    position: relative;
+    width: 450px;
+    height: 500px;
+    border-radius: 20px;
+    overflow: hidden;
+    background-color: white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.pet-section img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.portfolio-section {
+    margin-top: 120px;
+}
+
+.portfolio-section h2 {
+    font-size: 36px;
+    color: #111;
+    margin-bottom: 40px;
+}
+
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-top: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-top: 4px solid #8a2be2;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin: 0 0 10px 0;
+    color: #111;
+    font-size: 20px;
+}
+
+.card .role {
+    color: #8a2be2;
+    font-weight: 600;
+    font-size: 14px;
+    margin: 0 0 15px 0;
+}
+
+.card p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 15px;
+    margin: 0;
+}
