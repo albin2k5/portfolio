@@ -2,79 +2,157 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Albin Thomas Portfolio</title>
-    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albin Thomas | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <div class="logo">
-            <span id="unique">A</span>
-            <h2>Albin Thomas</h2>
-        </div>
-        <div class="nav">
-            <a href="#" class="active-btn">Home</a>
-            <a href="#" class="active-btn">About</a>
-            <a href="#" class="active-btn">Blog</a>
-            <a href="#" class="active-btn">Services</a>
-            <a href="#" class="contact-btn">Contact</a>
+    <header class="site-header">
+        <div class="nav-container">
+            <a href="#" class="brand-logo">Albin<span class="accent">.</span></a>
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#expertise">Skills</a></li>
+                    <li><a href="#work">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
         </div>
     </header>
 
-    <div class="hero">
-        <div class="hero-left">
-            <h1>Hello, I'm<br>Albin Thomas</h1>
-            <p>I'm a <span>B.Tech IT Student</span> and <span>Developer</span> studying at Cochin University of Science and Technology. I strive to build immersive and beautiful web applications through carefully crafted code and user-centric design.</p>
-            <a href="https://www.linkedin.com/in/albin-t-9b80a92a5/" class="hello-btn">Say Hello!</a>
+    <section id="home" class="hero-section">
+        <div class="container hero-content">
+            <p class="greeting">Hi, my name is</p>
+            <h1 class="main-title">Albin Thomas</h1>
+            <h2 class="sub-title">I build <span class="accent">secure</span> and <span class="accent">scalable</span> digital solutions.</h2>
+            <p class="bio">
+                I'm an Information Technology student at Cochin University of Science and Technology (CUSAT). My passion lies in software development, cybersecurity, and transforming complex problems into elegant, functional web applications.
+            </p>
+            <div class="hero-actions">
+                <a href="#work" class="btn btn-primary">View My Work</a>
+                <a href="#contact" class="btn btn-outline">Get In Touch</a>
+            </div>
+        </div>
+    </section>
 
-            <div class="stats">
-                <div class="stat-box">
-                    <h2>2 Y.</h2>
-                    <p>Experience</p>
+    <!-- Expertise/Skills Section -->
+    <section id="expertise" class="skills-section section-padding bg-light">
+        <div class="container">
+            <h2 class="section-heading">My Skills</h2>
+            <div class="skills-wrapper">
+                <div class="skill-category">
+                    <h3>Languages</h3>
+                    <div class="skill-tags">
+                        <span class="pill">C/C++</span>
+                        <span class="pill">JavaScript</span>
+                        <span class="pill">PHP</span>
+                        <span class="pill">Assembly</span>
+                    </div>
                 </div>
-                <div class="stat-box">
-                    <h2>15+</h2>
-                    <p>Projects Completed</p>
+                <div class="skill-category">
+                    <h3>Web Technologies</h3>
+                    <div class="skill-tags">
+                        <span class="pill">HTML5</span>
+                        <span class="pill">CSS3</span>
+                        <span class="pill">Node.js</span>
+                        <span class="pill">React</span>
+                        <span class="pill">Express.js</span>
+                    </div>
                 </div>
-                <div class="stat-box">
-                    <h2>10</h2> 
-                    <p>Happy Clients</p>
+                <div class="skill-category">
+                    <h3>Tools & Databases</h3>
+                    <div class="skill-tags">
+                        <span class="pill">MySQL</span>
+                        <span class="pill">Supabase</span>
+                        <span class="pill">Git & GitHub</span>
+                        <span class="pill">VS Code</span>
+                    </div>
                 </div>
             </div>
         </div>
-        <div class="pet-section">
-            <img src="/Users/albinthomas/Downloads/webdev/icon.jpg" alt="Albin Placeholder">
+    </section>
+
+
+    <section id="work" class="projects-section section-padding">
+        <div class="container">
+            <h2 class="section-heading">Selected Projects</h2>
+            <div class="project-grid">
+          
+                <article class="project-card">
+                    <div class="project-content">
+                        <span class="project-date">Feb 2026 - May 2026</span>
+                        <h3 class="project-title">Attendance & Payroll System</h3>
+                        <p class="project-desc">
+                            A standalone web application built with React to automate workplace attendance. Features an efficient, touchless QR-based marking system and automated payroll calculation based on verified logs.
+                        </p>
+                        <ul class="project-tech">
+                            <li>React</li>
+                            <li>Supabase</li>
+                            <li>QR Tech</li>
+                        </ul>
+                    </div>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-content">
+                        <span class="project-date">March 2026 - Present</span>
+                        <h3 class="project-title">Fine Print Decoder</h3>
+                        <p class="project-desc">
+                            An AI-powered platform designed to scan and summarize complex legal "Terms of Service" agreements. It automatically identifies and flags potentially unfavorable "fine print" terms to protect consumers.
+                        </p>
+                        <ul class="project-tech">
+                            <li>AI Integration</li>
+                            <li>JavaScript</li>
+                            <li>Web Platform</li>
+                        </ul>
+                    </div>
+                </article>
+
+            </div>
         </div>
-    </div>
+    </section>
 
-    <div class="portfolio-section" id="portfolio">
-        <h2>My Work & Experience</h2>
-        
-        <div class="cards-container">
-            <div class="card">
-                <h3>FinePrint Decoder</h3>
-                <p class="role">AI Web Application</p>
-                <p>Built a standalone website acting as a digital bodyguard that reads massive Terms of Service agreements and uses AI to summarize legal jargon, instantly identifying if a user is getting a bad deal.</p>
+    <section id="contact" class="contact-section section-padding bg-light">
+        <div class="container contact-container">
+            <div class="contact-info">
+                <h2 class="section-heading">Let's Connect</h2>
+                <p>I am currently open to new opportunities, internships, and freelance projects. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                <div class="contact-details">
+                    <p><strong>Email:</strong> 24it088albi@ug.cusat.ac.in</p>
+                    <p><strong>Location:</strong> Kottayam, Kerala</p>
+                </div>
             </div>
-
-            <div class="card">
-                <h3>QR Attendance & Payroll System</h3>
-                <p class="role">Mini Project | Supabase, React</p>
-                <p>Developed an employee attendance marker and payroll distributor utilizing QR codes for tracking, integrated with Supabase for backend database management.</p>
-            </div>
-
-            <div class="card">
-                <h3>Team Coordination VR Game</h3   >
-                <h3>DevOps Workshop</h3>
-                <p class="role">ECSA CUSAT | Feb 2025</p>
-                <p>Successfully completed a hands-on workshop focused on DevOps methodologies, automation, and modern software deployment practices.</p>
-            </div>
-
-            <div class="card">
-                <h3>Software Developer Intern</h3>
-                <p class="role">Tech Solutions Inc. | Summer 2025</p>
-                <p>Collaborated with the frontend team to build responsive UI components and optimize load times for the primary customer dashboard.</p>
-            </div>
+            
+            <form class="custom-form">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" rows="5" placeholder="How can we collaborate?" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
         </div>
-    </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>&copy; 2026 Albin Thomas. Built with HTML, CSS & JS.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
-</html>
+</html>\
